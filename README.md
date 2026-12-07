@@ -1,7 +1,8 @@
 # Práctica 04 - Casos de compra
 
 ## Enlaces de GitHub Pages
-http://127.0.0.1:5500/Practicas_BON_240491/practica3/documentacion/diccionario_datos_db_test_7b.html 
+https://jessi-cb6.github.io/Practicas_BON_240491/practica3/documentacion/diccionario_datos_db_test_7b.html
+
 
 
 # Práctica 03 - Manipulación de Datos en Conexiones Remotas a Bases de Datos Relacionales
