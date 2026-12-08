@@ -1,7 +1,8 @@
 # Práctica 04 - Casos de compra
 
 ## Enlaces de GitHub Pages
-https://jessi-cb6.github.io/Practicas_BON_240491/practica3/documentacion/diccionario_datos_db_test_7b.html
+
+https://jessi-cb6.github.io/Practicas_BON_240491/practica4/documentacion/diccionario_datos_db_test_7b.html
 
 
 
